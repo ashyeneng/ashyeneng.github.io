@@ -108,6 +108,7 @@ body {
   flex-direction: column;
   min-height: 100vh;
   padding-bottom: 0;
+  margin-bottom: 0 !important; /* cancel the old pinned-footer spacing added by the template's script */
 }
 
 body > * {
