@@ -1,11 +1,9 @@
 ---
 layout: single
-title: "Research"
+title: "Research Interests"
 permalink: /research/
 author_profile: true
 ---
-
-# Research Interests
 
 ## Nutritional interactions among soil bacteria
 
