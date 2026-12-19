@@ -7,7 +7,7 @@ author_profile: true
 
 ## Nutritional interactions among soil bacteria
 
-Microbes' interactions with each other and other organisms drive biogeochemical cycling. These interactions can occur though sharing or competition of macronutrients, such as carbon. However, pathways to metabolize these macronutrients can depend on bacterially produced micronutrients, which may not be produced by all members of a microbial community. We seek to  understand why only a fraction of a microbial community de novo synthesizes a given micronutrient. We use vitamin B12 as a model micronutrient and enzymatic cofactor to explore bacterial fitness traits and mechanisms associated with its production and utilization in soil ecosystems. This project is a collaboration between the Brodie and Taga Labs at the Lawrence Berkeley National Laboratory and UC Berkeley, respectively.
+Microbes' interactions with each other and other organisms drive biogeochemical cycling. These interactions can occur though metabolism of macronutrients, such as carbon. Moreover, macronutrient metabolic pathways can depend on bacterially produced micronutrients made by a subset of the community. We use vitamin B12 as a model micronutrient to understand why only a minority of bacteria *de novo* synthesize this enzymatic cofactor and the subsequent community impacts. We explore bacterial fitness traits and mechanisms associated with its production and utilization in soil ecosystems. This project is a collaboration between the Brodie and [Taga Labs](https://tagalab.org) at the Lawrence Berkeley National Laboratory and UC Berkeley, respectively.
 
 ## Microbial responses to environmental change
 
