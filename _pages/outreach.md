@@ -15,10 +15,6 @@ I am a co-organizer with the [Scientist Network for Advancing Policy (SNAP)](htt
 
 ## Other Outreach Activities
 
-I believe that anyone can be a scientist, especially with the right mentorship. My peers and I developed a 3-module soil microbiology curriculum for middle schoolers in Berkeley. We worked with teachers to pilot the curriculum in Spring 2026 and are continuing to develop this resource, which I hope to eventually make publicly available. 
-
-## Other Outreach Activities
-
 I believe that anyone can be a scientist, especially with the right mentorship. My peers and I developed a 3-module soil microbiology curriculum for middle schoolers in Berkeley. We worked with teachers to pilot the curriculum in Spring 2026 and are continuing to develop this resource, which I hope to eventually make publicly available.
 
 Strong mentors got me to where I am today, so it has always been a core goal of mine to mentor of junior students in the lab during my PhD. I try to adapt my mentorship style to match my trainee's needs, while being clear about expectations and serving as a resource for them. I am also a pen pal with [Letters to a Pre-Scientist](https://prescientist.org/), helping demystify what it means to be a scientist.
